@@ -1,6 +1,7 @@
 require('mason').setup()
 require('mason-lspconfig').setup {
-    ensure_installed = { 'lua_ls', 'pyright' },
+    ensure_installed = { 'lua_ls', 'pyright', 'postgres_lsp', 'clangd' },
+    automatic_enable = true,
 }
 
 -- Diagnostic Config
